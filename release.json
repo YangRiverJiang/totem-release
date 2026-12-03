@@ -1,0 +1,35 @@
+{
+  "software": "Totem",
+  "version": "2026.12.03-guest",
+  "version_code": 48,
+  "package": "com.sleepy.totem.guest",
+  "release_date": "2026-12-03",
+  "build_date": "Dec03-2026",
+  "source_commit": "2f170a440ebc13bb4537d7501332b4cd1c919bfc",
+  "sleepy_commit": "763611b0af66b10394126e9cc577d78556ced1d1",
+  "sleepy_build_date": "Dec02-2026",
+  "abi": [
+    "arm64-v8a"
+  ],
+  "minimum_android_api": 29,
+  "signer_sha256": "2e09a9d88f8da8c600a9178cdebd7962cda215fdb2ef6c219237899dceaa2461",
+  "apk": {
+    "file": "totem-release-dec03-2026.apk",
+    "bytes": 53608602,
+    "sha256": "421ba83b7d5977ae0877325623ece1d90679022fd27129ebeb4230eae5ef31e3"
+  },
+  "manuals": [
+    {
+      "file": "docs/Totem_User_Manual.docx",
+      "sha256": "e98ea623803de36c463f4890b8a4ccdb51a15f767dc7cfefd7efd3973f5dc8e3"
+    },
+    {
+      "file": "docs/Totem_User_Manual.pdf",
+      "sha256": "8d510c681c33104180a541bda729e1f859ffaafdbba3c16b49ca80e7d0f40238"
+    }
+  ],
+  "validity": {
+    "app": "Six calendar months from configured app build UTC",
+    "engine": "Historical epochs allowed; data epochs newer than native compile time plus 180 days are rejected"
+  }
+}
